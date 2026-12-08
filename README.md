@@ -12,9 +12,13 @@ Stellar Burgers https://stellarburgers.education-services.ru/
 
 Установка зависимостей: `pip install -r requirements.txt`.
 Запуск всех тестов: `pytest -v`.
-Allure-отчет: 
+
+Allure отчет:
 pytest -v --alluredir=allure-results
 allure generate allure-results -o allure-report --clean
 allure open allure-report
+
 Запуск тестов и оценка покрытия:
-`$ pytest --cov=praktikum --cov-report=html`
+pytest --cov=tests - оценка покрытия.
+pytest --cov=tests --cov-report=html - формирование HTML.
+HTML отчет: htmlcov/index.html - открытие HTML в браузере.
